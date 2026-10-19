@@ -21,7 +21,7 @@ Videos made with motion-render. Each is an animation built with Claude Motion, w
 
 A promotional video for motion-render's sound effects. Effects play throughout, timed to cards appearing, chips flying and steps lighting up.
 
-<!-- 👇 video: motion-render-sfx-intro.mp4 (same URL as on 作例) -->
+https://github.com/user-attachments/assets/8f07f8f6-25f2-4a5a-9bc1-81eb3115902a
 
 <sub>🎧 Sound effects: ElevenLabs ([11.ai](https://11.ai))</sub>
 
@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/8729854f-7018-4401-bf76-bc9f8875ae79
 
 A bug in kotobae, a proofreading app of mine: the sentence shown in a popup did not match the one that was selected.
 
-<!-- 👇 video: kotobae-107-popup-duplication.mp4 (same URL as on 作例) -->
+https://github.com/user-attachments/assets/e2be5c37-a2ce-4567-b7d3-c9ad68811fd4
 
 ---
 
@@ -65,4 +65,4 @@ A bug in kotobae, a proofreading app of mine: the sentence shown in a popup did 
 
 An introduction to a git plugin I wrote for yazi, a terminal file manager.
 
-<!-- 👇 video: yazi-git-intro.mp4 (same URL as on 作例) -->
+https://github.com/user-attachments/assets/0c916d8a-b303-43bb-8371-f06275550748
