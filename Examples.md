@@ -21,7 +21,7 @@ Videos made with motion-render. Each is an animation built with Claude Motion, w
 
 A promotional video for motion-render's sound effects. Effects play throughout, timed to cards appearing, chips flying and steps lighting up.
 
-https://github.com/user-attachments/assets/8f07f8f6-25f2-4a5a-9bc1-81eb3115902a
+https://github.com/user-attachments/assets/bac1fa09-5bba-40dc-bc10-6f4aaef3fd4a
 
 <sub>🎧 Sound effects: ElevenLabs ([11.ai](https://11.ai))</sub>
 
